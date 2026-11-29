@@ -136,7 +136,7 @@ A few notes to read the table correctly:
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
     <figure>
-      <img src="images\image1.png" 
+      <img src="images/image1.png" 
           alt="CubeMarsTool Servo Control panel with the input fields annotated with their units — P (degrees), S (ERPM), the Multi/Single trap-control position, speed, and acceleration fields (°, ERPM, ERPM/s²), I (A), B (A), T (N·m), and duty (dimensionless)">
       <figcaption>
         Figure 3.1: CubeMarsTool Servo Control panel with the input fields annotated with their units — P (degrees), S (ERPM), the Multi/Single trap-control position, speed, and acceleration fields (°, ERPM, ERPM/s²), I (A), B (A), T (N·m), and duty (dimensionless).

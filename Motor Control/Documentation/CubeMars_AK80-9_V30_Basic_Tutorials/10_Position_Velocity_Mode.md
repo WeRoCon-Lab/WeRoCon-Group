@@ -157,7 +157,7 @@ The star of the chapter: first the very same 90° target as Ch 9's demo — this
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
      <figure>
-      <img src="images\image11.png" 
+      <img src="images/image11.png" 
           alt="Servo Trap Multi-Mode Control : Position = 90, Speed = 5000, Acceleration = 30000">
       <figcaption>
         Figure 10.1: Servo Trap Multi-Mode Control : Position = 90, Speed = 5000, Acceleration = 30000. <i>Screenshots captured from CubeMars' CubeMarsTool parameter-configuration software, © CubeMars / Nanchang Kude Intelligent Technology Co., Ltd.</i>
@@ -168,7 +168,7 @@ The star of the chapter: first the very same 90° target as Ch 9's demo — this
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
-      <video src="videos\video9.mp4" width="640" height="360" controls></video>
+      <video src="videos/video9.mp4" width="640" height="360" controls></video>
       <p style="width: 640px; text-align: center; margin-top: 4px;">
       <i>Video 10.1: Servo Trap Multi-Mode Control : Position = 90, Speed = 5000, Acceleration = 30000</i>
       </p>
@@ -187,7 +187,7 @@ The compass dial of §3, visited quadrant by quadrant.
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
      <figure>
-      <img src="images\image12.png" 
+      <img src="images/image12.png" 
           alt="Servo Trap Single-Mode Control : Position = 90, Speed = 5000, Acceleration = 30000">
       <figcaption>
         Figure 10.2: Servo Trap Single-Mode Control : Position = 90, Speed = 5000, Acceleration = 30000. <i>Screenshots captured from CubeMars' CubeMarsTool parameter-configuration software, © CubeMars / Nanchang Kude Intelligent Technology Co., Ltd.</i>
@@ -198,7 +198,7 @@ The compass dial of §3, visited quadrant by quadrant.
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
-      <video src="videos\video10.mp4" width="640" height="360" controls></video>
+      <video src="videos/video10.mp4" width="640" height="360" controls></video>
       <p style="width: 640px; text-align: center; margin-top: 4px;">
       <i>Video 10.2: Servo Trap Single-Mode Control : Position = 90, Speed = 5000, Acceleration = 30000</i>
       </p>

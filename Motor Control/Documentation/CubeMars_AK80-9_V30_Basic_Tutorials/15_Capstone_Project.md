@@ -318,6 +318,8 @@ Keeping these two corrections separate matters: if a joint ever moves the wrong 
 3. Find the **"normal_walk_1_1-2"** trial folder for a subject folder `AB01`— this is the Walk data at 1.2 m/s speed condition this chapter uses (§3.1 explains why 1.2 m/s specifically).
 4. Copy the whole **"normal_walk_1_1-2"** folder onto your Pi, and note the paths to its **`*_angle.csv`** and **`*_grf.csv`** files — both are needed (the angle file for the trajectory, the GRF file to find the gait-cycle boundaries inside it, §3.2 below). Point `ANGLE_CSV_PATH` and `GRF_CSV_PATH` (in the script's USER SETTINGS) at these two files.
 
+> 💡 **Shortcut:** the two files this chapter uses are already in the repository: [`AB01_normal_walk_1_1-2_angle.csv`](../../Codes/ak80-9_tutorials/AB01_normal_walk_1_1-2_angle.csv) and [`AB01_normal_walk_1_1-2_grf.csv`](../../Codes/ak80-9_tutorials/AB01_normal_walk_1_1-2_grf.csv). Keep them in the same folder as the script and you do not need to change the paths.
+
 ### 3.2 What is actually inside the data we use
 
 The dataset organizes each subject's recordings by task and condition. For the Walk @1.2 m/s trial, this controller reads two CSVs from the SAME trial folder, both sampled at **200 Hz** with a `time` column that does not start at zero (it is a slice of a longer continuous recording — this particular trial's `time` column runs from 40.000 s to 60.000 s, for example):
@@ -511,8 +513,11 @@ logged) are still produced.
 # This trial's left leg completes one gait cycle (heel-strike to
 # heel-strike) in 1.085 s at a 200 Hz sample rate, cadence ~110 steps/min.
 # USE YOUR OWN PATHS: the ones below are only valid on the author's Pi, not yours.
-ANGLE_CSV_PATH = "/home/pi/ak80-9_tutorials/AB01_normal_walk_1_1-2_angle.csv"
-GRF_CSV_PATH   = "/home/pi/ak80-9_tutorials/AB01_normal_walk_1_1-2_grf.csv"
+# By default both files are read from the folder that holds this script.
+from pathlib import Path
+_SCRIPT_DIR = Path(__file__).resolve().parent
+ANGLE_CSV_PATH = str(_SCRIPT_DIR / "AB01_normal_walk_1_1-2_angle.csv")
+GRF_CSV_PATH   = str(_SCRIPT_DIR / "AB01_normal_walk_1_1-2_grf.csv")
 
 # How many CONSECUTIVE strides, starting from the trial's very first
 # heel-strike, to send to the motors as one continuous trajectory. There
@@ -1897,8 +1902,11 @@ logged) are still produced.
 # This trial's left leg completes one gait cycle (heel-strike to
 # heel-strike) in 1.085 s at a 200 Hz sample rate, cadence ~110 steps/min.
 # USE YOUR OWN PATHS: the ones below are only valid on the author's Pi, not yours.
-ANGLE_CSV_PATH = "/home/pi/ak80-9_tutorials/AB01_normal_walk_1_1-2_angle.csv"
-GRF_CSV_PATH   = "/home/pi/ak80-9_tutorials/AB01_normal_walk_1_1-2_grf.csv"
+# By default both files are read from the folder that holds this script.
+from pathlib import Path
+_SCRIPT_DIR = Path(__file__).resolve().parent
+ANGLE_CSV_PATH = str(_SCRIPT_DIR / "AB01_normal_walk_1_1-2_angle.csv")
+GRF_CSV_PATH   = str(_SCRIPT_DIR / "AB01_normal_walk_1_1-2_grf.csv")
 
 # How many CONSECUTIVE strides, starting from the trial's very first
 # heel-strike, to send to the motors as one continuous trajectory. There
@@ -3253,8 +3261,11 @@ logged) are still produced.
 # This trial's left leg completes one gait cycle (heel-strike to
 # heel-strike) in 1.085 s at a 200 Hz sample rate, cadence ~110 steps/min.
 # USE YOUR OWN PATHS: the ones below are only valid on the author's Pi, not yours.
-ANGLE_CSV_PATH = "/home/pi/ak80-9_tutorials/AB01_normal_walk_1_1-2_angle.csv"
-GRF_CSV_PATH   = "/home/pi/ak80-9_tutorials/AB01_normal_walk_1_1-2_grf.csv"
+# By default both files are read from the folder that holds this script.
+from pathlib import Path
+_SCRIPT_DIR = Path(__file__).resolve().parent
+ANGLE_CSV_PATH = str(_SCRIPT_DIR / "AB01_normal_walk_1_1-2_angle.csv")
+GRF_CSV_PATH   = str(_SCRIPT_DIR / "AB01_normal_walk_1_1-2_grf.csv")
 
 # How many CONSECUTIVE strides, starting from the trial's very first
 # heel-strike, to send to the motors as one continuous trajectory. There
@@ -4356,6 +4367,14 @@ Nothing else in the impedance law, gain values, or loop structure changes betwee
 5. **SciPy documentation**, `scipy.interpolate.CubicSpline` — the spline-and-analytic-derivative technique used in §3.3 to generate a smooth, self-consistent $P_d(t)$/$V_d(t)$ pair from the dataset's discrete samples.
 6. **The Open-Source Leg (OSL) project, opensourceleg.readthedocs.io** — the reference knee/ankle position and impedance control examples this chapter's joint-limit constants and gear-ratio callout (§3.4) are checked against.
 4. **SciPy documentation**, `scipy.interpolate.CubicSpline` and `scipy.io.loadmat` — the spline-and-analytic-derivative technique used in §3.3 to generate a smooth, self-consistent $P_d(t)$/$V_d(t)$ pair, and the segmentation-file reader used in §3.2's cycle-boundary detection.
+
+### Dataset Citation
+
+The gait data used in this chapter, including the sample files in `Motor Control/Codes/ak80-9_tutorials/`, comes from the Scherpereel et al. dataset (EPIC Lab, Georgia Institute of Technology), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+
+> Scherpereel, K. L., Molinaro, D. D., Inan, O. T., Shepherd, M. & Young, A. J. (2023). A human lower-limb biomechanics and wearable sensors dataset during cyclic and non-cyclic activities. *Scientific Data*, **10**, 924. https://doi.org/10.1038/s41597-023-02840-6
+
+Dataset download: https://doi.org/10.35090/gatech/70296
 
 ---
 

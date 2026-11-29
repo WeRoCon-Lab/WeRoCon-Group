@@ -471,7 +471,7 @@ The ERPM column doubles as a live check of Ch 3's ÷189 rule: whatever shaft spe
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
      <figure>
-          <img src="images\image6.png" 
+          <img src="images/image6.png" 
                alt="Servo Control / General Control panel with the duty field highlighted, value 0.20 entered, and the Real-time Data speed field visible in the same frame showing the corresponding settled ERPM — the reader's reference for where the command goes and where its effect appears.">
           <figcaption>
           Figure 5.1: Servo Control / General Control panel (Right) with the duty field highlighted, value 0.20 entered, and the Real-time Data (Left) speed field visible in the same frame showing the corresponding settled ERPM — the reader's reference for where the command goes and where its effect appears.
@@ -482,7 +482,7 @@ The ERPM column doubles as a live check of Ch 3's ÷189 rule: whatever shaft spe
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
      <figure style="text-align: center; margin: 0;">
-    <video src="videos\video1.mp4" width="640" height="360" controls></video>
+    <video src="videos/video1.mp4" width="640" height="360" controls></video>
      <p style="width: 640px; text-align: center; margin-top: 4px;">
      <i>Video 5.1: Output Shaft of the Motor rotating at Duty-Cycle 0.2.</i>
      </p>
@@ -491,7 +491,7 @@ The ERPM column doubles as a live check of Ch 3's ÷189 rule: whatever shaft spe
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
      <figure style="text-align: center; margin: 0;">
-     <video src="videos\video2.mp4" width="640" height="360" controls></video>
+     <video src="videos/video2.mp4" width="640" height="360" controls></video>
      <p style="width: 640px; text-align: center; margin-top: 4px;">
      <i>Video 5.2: Output Shaft of the Motor rotating at Duty-Cycle 0.5.</i>
      </p>
@@ -500,7 +500,7 @@ The ERPM column doubles as a live check of Ch 3's ÷189 rule: whatever shaft spe
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
      <figure style="text-align: center; margin: 0;">
-     <video src="videos\video3.mp4" width="640" height="360" controls></video>
+     <video src="videos/video3.mp4" width="640" height="360" controls></video>
      <p style="width: 640px; text-align: center; margin-top: 4px;">
      <i>Video 5.3: Output Shaft of the Motor rotating at Duty-Cycle -0.1.</i>
      </p>

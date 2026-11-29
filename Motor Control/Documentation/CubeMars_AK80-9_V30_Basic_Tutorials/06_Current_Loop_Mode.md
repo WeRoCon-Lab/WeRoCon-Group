@@ -340,7 +340,7 @@ One thing the camera cannot show: the *mechanism* that ends the acceleration —
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
     <figure>
-      <img src="images\image7.png" 
+      <img src="images/image7.png" 
           alt="Servo General Control panel with the I field highlighted and 1A entered.">
       <figcaption>
         Figure 6.1: Servo Control panel with the I field highlighted and 1 A entered, framed together with the Real-time Data speed field mid-spin-up — the reader's reference for where the command goes and where its (indirect) effect appears. <i>Screenshots captured from CubeMars' CubeMarsTool parameter-configuration software, © CubeMars / Nanchang Kude Intelligent Technology Co., Ltd.</i>
@@ -351,7 +351,7 @@ One thing the camera cannot show: the *mechanism* that ends the acceleration —
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
-    <video src="videos\video4.mp4" width="640" height="360" controls></video>
+    <video src="videos/video4.mp4" width="640" height="360" controls></video>
      <p style="width: 640px; text-align: center; margin-top: 4px;">
      <i>Video 6.1: Output Shaft of the Motor rotating at a constant current of 1 A.</i>
      </p>
@@ -373,7 +373,7 @@ One command produced two behaviors — braking, then reverse drive — because t
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
-    <video src="videos\video5.mp4" width="640" height="360" controls></video>
+    <video src="videos/video5.mp4" width="640" height="360" controls></video>
      <p style="width: 640px; text-align: center; margin-top: 4px;">
      <i>Video 6.2: Continuous clip of the flagged shaft: spinning forward under +1 A → command flipped to −1 A → visible deceleration → momentary stop → clean spin-up in reverse.</i>
      </p>

@@ -275,7 +275,7 @@ For a picture of what a settled speed looks like on the bench, Figure 8.1 and Vi
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
      <figure>
-      <img src="images\image8.png" 
+      <img src="images/image8.png" 
           alt="Servo Control Panel for Motor spinning at constant speed 38073 ERPM">
       <figcaption>
         Figure 8.1: Servo Control Panel for Motor spinning at constant speed 38073 ERPM. <i>Screenshots captured from CubeMars' CubeMarsTool parameter-configuration software, © CubeMars / Nanchang Kude Intelligent Technology Co., Ltd.</i>
@@ -286,7 +286,7 @@ For a picture of what a settled speed looks like on the bench, Figure 8.1 and Vi
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
-      <video src="videos\video6.mp4" width="640" height="360" controls></video>
+      <video src="videos/video6.mp4" width="640" height="360" controls></video>
       <p style="width: 640px; text-align: center; margin-top: 4px;">
       <i>Video 8.1: Motor spinning at constant speed 38073 ERPM</i>
       </p>

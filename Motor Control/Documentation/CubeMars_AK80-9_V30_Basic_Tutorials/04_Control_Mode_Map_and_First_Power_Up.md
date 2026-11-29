@@ -173,35 +173,35 @@ To double-check your work: Real-time Status should show no faults, and Real-time
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
     <figure>
-      <img src="images\image2.jpeg" 
+      <img src="images/image2.jpeg" 
           alt="Connecting the CubeMars Motor with Laptop Using R-Link">
       <figcaption>
         Figure 4.1: Connecting the CubeMars Motor with Laptop Using R-Link.
       </figcaption>
     </figure>
     <figure>
-      <img src="images\image3.jpeg" 
+      <img src="images/image3.jpeg" 
           alt="Complete Connection Bird's Eye View">
       <figcaption>
         Figure 4.2: Complete Connection Bird's Eye View.
       </figcaption>
     </figure>
     <figure>
-      <img src="images\image4.png" 
+      <img src="images/image4.png" 
           alt="Connection panel just after a successful connect — baud rate and COM port visible, status showing Connected to COMx">
       <figcaption>
         Figure 4.3*: Connection panel just after a successful connect — baud rate and COM port visible, status showing Connected to COMx
       </figcaption>
     </figure>
     <figure>
-      <img src="images\image5.png" 
+      <img src="images/image5.png" 
           alt="Configuration → Basic Settings page with the Read, Motor Identification, Encoder Identification, and Write buttons marked with numbered callouts in the order of the procedure.">
       <figcaption>
         Figure 4.4*: Configuration → Basic Settings page with the Read, Motor Identification, Encoder Identification, and Write buttons marked with numbered callouts in the order of the procedure.
       </figcaption>
     </figure>
     <figure>
-      <img src="images\image0.png" 
+      <img src="images/image0.png" 
           alt="Real-time Status panel after calibration, showing the firmware version, parameter status, operating mode, and an empty fault field.">
       <figcaption>
         Figure 4.5*: Real-time Status panel after calibration, showing the firmware version, parameter status, operating mode, and an empty fault field — our "this is what healthy looks like" reference picture for the series.

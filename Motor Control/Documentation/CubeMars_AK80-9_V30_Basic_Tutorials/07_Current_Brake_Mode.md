@@ -275,7 +275,7 @@ One thing you cannot see directly: the controller's direction decision happens i
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
      <figure>
-      <img src="images\image8.png" 
+      <img src="images/image8.png" 
           alt="Servo Control Panel for Motor spinning at constant speed 38073 ERPM">
       <figcaption>
         Figure 7.1: Servo Control Panel for Motor spinning at constant speed 38073 ERPM. <i>Screenshots captured from CubeMars' CubeMarsTool parameter-configuration software, © CubeMars / Nanchang Kude Intelligent Technology Co., Ltd.</i>
@@ -286,7 +286,7 @@ One thing you cannot see directly: the controller's direction decision happens i
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
-      <video src="videos\video6.mp4" width="640" height="360" controls></video>
+      <video src="videos/video6.mp4" width="640" height="360" controls></video>
       <p style="width: 640px; text-align: center; margin-top: 4px;">
       <i>Video 7.1: Motor spinning at constant speed 38073 ERPM</i>
       </p>
@@ -296,7 +296,7 @@ One thing you cannot see directly: the controller's direction decision happens i
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
      <figure>
-      <img src="images\image9.png" 
+      <img src="images/image9.png" 
           alt="Servo Control Panel for applying Braking Current of 2A">
       <figcaption>
         Figure 7.2: Servo Control Panel for applying Braking Current of 2A. <i>Screenshots captured from CubeMars' CubeMarsTool parameter-configuration software, © CubeMars / Nanchang Kude Intelligent Technology Co., Ltd.</i>
@@ -307,7 +307,7 @@ One thing you cannot see directly: the controller's direction decision happens i
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
-      <video src="videos\video7.mp4" width="640" height="360" controls></video>
+      <video src="videos/video7.mp4" width="640" height="360" controls></video>
       <p style="width: 640px; text-align: center; margin-top: 4px;">
       <i>Video 7.2: Suddenly applying braking torque of 2A while the motor is spinning at constant velocity of 38073 ERPM</i>
       </p>

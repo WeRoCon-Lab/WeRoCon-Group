@@ -15,8 +15,10 @@ A step-by-step tutorial series on understanding and controlling the CubeMars AK8
 11. [Chapter 11 — MIT (Force) Control Mode](11_MIT_Force_Control_Mode.md)
 12. [Chapter 12 — Choosing the Right Control Mode](12_Choosing_the_Right_Control_Mode.md)
 13. [Chapter 13 — From Bench to Robot: Controlling the AK80-9 from a Raspberry Pi 5 using Python](13_Controlling_the_AK80-9_from_a_Raspberry_Pi_5.md)
-14. [Chapter 14 — The Complete Phrasebook: Every Control Mode from Python](14_Different_Control_Modes_Using_Python_EpicallyPowerFullAPI.md)
+14. [Chapter 14 — The Complete Phrasebook: Every Control Mode from Python](14_Control_Modes_from_Python.md)
 15. [Chapter 15 — Capstone Project: Dual-Motor Control Using a Time-Based Knee–Ankle Trajectory Position Controller for a Powered Prosthetic Leg](15_Capstone_Project.md)
 
 
-> **Note :** All the codes of these tutorials can be found at Motor Control/Codes/ak80-9_Tutorials folder of this repository. 
+> **Note:** All the code for these tutorials is in [`Motor Control/Codes/ak80-9_tutorials/`](../../Codes/ak80-9_tutorials).
+
+> **Motor manual:** Download it from CubeMars under "Support and Downloads" on the [AK80-9 V3.0 product page](https://www.cubemars.com/product/ak80-9-v3-0-robotic-actuator.html). The page numbers cited in these chapters refer to the *AK Series Module Product Manual, Ver. 3.0.1 (2025.03.14)*; other revisions may be numbered differently.

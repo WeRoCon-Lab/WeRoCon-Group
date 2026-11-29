@@ -1,6 +1,6 @@
 # Chapter 13 — From Bench to Robot: Controlling the AK80-9 from a Raspberry Pi 5 using Python
 
-[← Back to Contents](00_Contents.md) | [Next Lesson: Chapter 14 — The Complete Phrasebook →](14_Different_Control_Modes_Using_Python_EpicallyPowerFullAPI.md)
+[← Back to Contents](00_Contents.md) | [Next Lesson: Chapter 14 — The Complete Phrasebook →](14_Control_Modes_from_Python.md)
 
 ---
 
@@ -95,7 +95,7 @@ The HAT plugs directly onto the Pi's **40-pin GPIO header** — no individual ju
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
      <figure>
-      <img src="images\image15.jpeg" 
+      <img src="images/image15.jpeg" 
           alt="Photograph of CAN HAT over Raspberry Pi 5 Board Assembly">
       <figcaption>
         Figure 13.1: Photograph of CAN HAT over Raspberry Pi 5 Board Assembly. Notice how the word "RS485" written over the CAN HAT Board is towards the side of the USB Ports and the word "HAT" is towards the outer side of the RPi Board. 
@@ -740,4 +740,4 @@ This chapter closes the loop the series opened on page one: Chapter 1's "robot's
 
 ---
 
-[← Back to Contents](00_Contents.md) | [Next Lesson: Chapter 14 — The Complete Phrasebook →](14_Different_Control_Modes_Using_Python_EpicallyPowerFullAPI.md)
+[← Back to Contents](00_Contents.md) | [Next Lesson: Chapter 14 — The Complete Phrasebook →](14_Control_Modes_from_Python.md)

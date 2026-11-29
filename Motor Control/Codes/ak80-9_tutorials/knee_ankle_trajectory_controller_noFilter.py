@@ -80,8 +80,11 @@ logged) are still produced.
 # Walk / 1.2 m/s condition -- Ch 15 §3.1). Verified against the real
 # download: this trial's left leg completes one gait cycle (heel-strike to
 # heel-strike) in 1.085 s at a 200 Hz sample rate, cadence ~110 steps/min.
-ANGLE_CSV_PATH = "AB01_normal_walk_1_1-2_angle.csv"
-GRF_CSV_PATH   = "AB01_normal_walk_1_1-2_grf.csv"
+# By default both files are read from the folder that holds this script.
+from pathlib import Path
+_SCRIPT_DIR = Path(__file__).resolve().parent
+ANGLE_CSV_PATH = str(_SCRIPT_DIR / "AB01_normal_walk_1_1-2_angle.csv")
+GRF_CSV_PATH   = str(_SCRIPT_DIR / "AB01_normal_walk_1_1-2_grf.csv")
 
 # How many CONSECUTIVE strides, starting from the trial's very first
 # heel-strike, to send to the motors as one continuous trajectory. There

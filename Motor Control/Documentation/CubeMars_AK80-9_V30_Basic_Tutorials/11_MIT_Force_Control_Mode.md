@@ -276,7 +276,7 @@ The equation cut down to a single term: $K_p = 0$, $K_d = 0$, so $\tau_{\mathrm{
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
      <figure>
-      <img src="images\image13.png" 
+      <img src="images/image13.png" 
           alt="MIT Mode Torque Control : Position = 0, Velocity = 0, Feedforward Torque = 14">
       <figcaption>
         Figure 11.1: MIT Mode Torque Control : Position = 0, Velocity = 0, Feedforward Torque = 14. <i>Screenshots captured from CubeMars' CubeMarsTool parameter-configuration software, © CubeMars / Nanchang Kude Intelligent Technology Co., Ltd.</i>
@@ -287,7 +287,7 @@ The equation cut down to a single term: $K_p = 0$, $K_d = 0$, so $\tau_{\mathrm{
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
-      <video src="videos\video11.mp4" width="640" height="360" controls></video>
+      <video src="videos/video11.mp4" width="640" height="360" controls></video>
       <p style="width: 640px; text-align: center; margin-top: 4px;">
       <i>Video 11.1: MIT Mode Torque Control : Position = 0, Velocity = 0, Feedforward Torque = 14</i>
       </p>
@@ -309,7 +309,7 @@ Two live terms now: $K_p = 0$, so $\tau_{\mathrm{cmd}} = K_d(V_d - V)$ (§8).
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
      <figure>
-      <img src="images\image14.png" 
+      <img src="images/image14.png" 
           alt="MIT Mode Velocity Control : Position = 0, Velocity = 3, Feedforward Torque = 0, Kp = 0, Kd = 1">
       <figcaption>
         Figure 11.2: MIT Mode Velocity Control : Position = 0, Velocity = 3, Feedforward Torque = 0, Kp = 0, Kd = 1. <i>Screenshots captured from CubeMars' CubeMarsTool parameter-configuration software, © CubeMars / Nanchang Kude Intelligent Technology Co., Ltd.</i>
@@ -320,7 +320,7 @@ Two live terms now: $K_p = 0$, so $\tau_{\mathrm{cmd}} = K_d(V_d - V)$ (§8).
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
-      <video src="videos\video12.mp4" width="640" height="360" controls></video>
+      <video src="videos/video12.mp4" width="640" height="360" controls></video>
       <p style="width: 640px; text-align: center; margin-top: 4px;">
       <i>Video 11.2: MIT Mode Velocity Control : Position = 0, Velocity = 3, Feedforward Torque = 0, Kp = 0, Kd = 1</i>
       </p>
@@ -350,7 +350,7 @@ One honest note: the sensation in Part A — the graded spring resistance growin
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
-      <video src="videos\video13.mp4" width="640" height="360" controls></video>
+      <video src="videos/video13.mp4" width="640" height="360" controls></video>
       <p style="width: 640px; text-align: center; margin-top: 4px;">
       <i>Video 11.3: MIT Mode Position Control : Position = 1.57, Velocity = 0, Feedforward Torque = 0, Kp = 5, Kd = 0</i>
       </p>
@@ -359,7 +359,7 @@ One honest note: the sensation in Part A — the graded spring resistance growin
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
-      <video src="videos\video14.mp4" width="640" height="360" controls></video>
+      <video src="videos/video14.mp4" width="640" height="360" controls></video>
       <p style="width: 640px; text-align: center; margin-top: 4px;">
       <i>Video 11.4: MIT Mode Position Control : Position = 1.57, Velocity = 0, Feedforward Torque = 0, Kp = 5, Kd = 1</i>
       </p>

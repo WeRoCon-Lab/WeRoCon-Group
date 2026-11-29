@@ -221,7 +221,7 @@ Two mode-specific cautions, both direct consequences of §1's warning box. First
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
      <figure>
-      <img src="images\image10.png" 
+      <img src="images/image10.png" 
           alt="Servo Control Panel for Position Command of 90 Degrees">
       <figcaption>
         Figure 9.1: Servo Control Panel for Position Command of 90 Degrees <i>Screenshots captured from CubeMars' CubeMarsTool parameter-configuration software, © CubeMars / Nanchang Kude Intelligent Technology Co., Ltd.</i>
@@ -232,7 +232,7 @@ Two mode-specific cautions, both direct consequences of §1's warning box. First
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
-      <video src="videos\video8.mp4" width="640" height="360" controls></video>
+      <video src="videos/video8.mp4" width="640" height="360" controls></video>
       <p style="width: 640px; text-align: center; margin-top: 4px;">
       <i>Video 9.1: Servo Action for Position Command of 90 Degrees</i>
       </p>
