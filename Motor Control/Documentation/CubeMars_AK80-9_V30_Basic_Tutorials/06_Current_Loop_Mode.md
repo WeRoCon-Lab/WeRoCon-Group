@@ -349,14 +349,12 @@ One thing the camera cannot show: the *mechanism* that ends the acceleration —
 </figure>
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-    <video src="videos/video4.mp4" width="640" height="360" controls></video>
-     <p style="width: 640px; text-align: center; margin-top: 4px;">
-     <i>Video 6.1: Output Shaft of the Motor rotating at a constant current of 1 A.</i>
-     </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/911128ea-a137-482f-a686-2d55667e506a
+
+<p>
+<i>Video 6.1: Output Shaft of the Motor rotating at a constant current of 1 A.</i>
+</p>
+
   
 
 ### Demo 2 — Direction Flip
@@ -371,14 +369,11 @@ One thing the camera cannot show: the *mechanism* that ends the acceleration —
 
 One command produced two behaviors — braking, then reverse drive — because the sign fixed the *torque* direction, while the mechanics decided, moment by moment, what that torque actually did (§3).
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-    <video src="videos/video5.mp4" width="640" height="360" controls></video>
-     <p style="width: 640px; text-align: center; margin-top: 4px;">
-     <i>Video 6.2: Continuous clip of the flagged shaft: spinning forward under +1 A → command flipped to −1 A → visible deceleration → momentary stop → clean spin-up in reverse.</i>
-     </p>
-  </figure>
-</div>
+https://github.com/user-attachments/assets/0c40b4d3-46ab-433e-bc24-eb3e0d83bd9d
+
+<p>
+<i>Video 6.2: Continuous clip of the flagged shaft: spinning forward under +1 A → command flipped to −1 A → visible deceleration → momentary stop → clean spin-up in reverse.</i>
+</p>
 
 ## When to Use Current Loop Mode — and When Not
 

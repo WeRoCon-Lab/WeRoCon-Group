@@ -230,14 +230,11 @@ Two mode-specific cautions, both direct consequences of §1's warning box. First
 </figure>
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video8.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 9.1: Servo Action for Position Command of 90 Degrees</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/da22a226-22c9-4aff-bac8-59b1789615fc
+
+<p>
+<i>Video 9.1: Servo Action for Position Command of 90 Degrees</i>
+</p>
 
 ## When to Use Position Loop Mode — and When Not
 

@@ -480,32 +480,23 @@ The ERPM column doubles as a live check of Ch 3's ÷189 rule: whatever shaft spe
   </figure>
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-     <figure style="text-align: center; margin: 0;">
-    <video src="videos/video1.mp4" width="640" height="360" controls></video>
-     <p style="width: 640px; text-align: center; margin-top: 4px;">
-     <i>Video 5.1: Output Shaft of the Motor rotating at Duty-Cycle 0.2.</i>
-     </p>
-  </figure>
-</div>
+https://github.com/user-attachments/assets/d442b329-985f-443e-8267-920a895cda6e
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-     <figure style="text-align: center; margin: 0;">
-     <video src="videos/video2.mp4" width="640" height="360" controls></video>
-     <p style="width: 640px; text-align: center; margin-top: 4px;">
-     <i>Video 5.2: Output Shaft of the Motor rotating at Duty-Cycle 0.5.</i>
-     </p>
-  </figure>
-</div>
+<p>
+<i>Video 5.1: Output Shaft of the Motor rotating at Duty-Cycle 0.2.</i>
+</p>
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-     <figure style="text-align: center; margin: 0;">
-     <video src="videos/video3.mp4" width="640" height="360" controls></video>
-     <p style="width: 640px; text-align: center; margin-top: 4px;">
-     <i>Video 5.3: Output Shaft of the Motor rotating at Duty-Cycle -0.1.</i>
-     </p>
-  </figure>
-</div>
+https://github.com/user-attachments/assets/45e88755-a095-4596-bb7e-6c4fc046dbe5
+
+<p>
+<i>Video 5.2: Output Shaft of the Motor rotating at Duty-Cycle 0.5.</i>
+</p>
+
+https://github.com/user-attachments/assets/870a9f4c-d44a-4dc8-a5e8-239fdf8af310
+
+<p>
+<i>Video 5.3: Output Shaft of the Motor rotating at Duty-Cycle -0.1.</i>
+</p>
 
 ## When to Use Duty Cycle Mode — and When Not
 

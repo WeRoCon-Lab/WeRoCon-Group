@@ -285,14 +285,11 @@ The equation cut down to a single term: $K_p = 0$, $K_d = 0$, so $\tau_{\mathrm{
 </figure>
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video11.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 11.1: MIT Mode Torque Control : Position = 0, Velocity = 0, Feedforward Torque = 14</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/73df911e-5f46-40f1-b862-880b7772df7a
+
+<p>
+<i>Video 11.1: MIT Mode Torque Control : Position = 0, Velocity = 0, Feedforward Torque = 14</i>
+</p>
 
 ### Demo 2 — Pure Velocity Control
 
@@ -318,14 +315,11 @@ Two live terms now: $K_p = 0$, so $\tau_{\mathrm{cmd}} = K_d(V_d - V)$ (§8).
 </figure>
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video12.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 11.2: MIT Mode Velocity Control : Position = 0, Velocity = 3, Feedforward Torque = 0, Kp = 0, Kd = 1</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/f45dbfc1-4f7a-41e8-8e7e-271edecb7d47
+
+<p>
+<i>Video 11.2: MIT Mode Velocity Control : Position = 0, Velocity = 3, Feedforward Torque = 0, Kp = 0, Kd = 1</i>
+</p>
 
 ### Demo 3 — Position Control: Feeling $K_p$ and $K_d$
 
@@ -348,24 +342,17 @@ One honest note: the sensation in Part A — the graded spring resistance growin
 
 > **Note — what the two gains do, in one breath.** As you increase $K_p$, the spring behavior of the shaft increases: it holds its target more stiffly, resists your hand more strongly, and sags less under any load (the sag is $\tau_L / K_p$, §7). $K_d$ acts on the velocity: it damps the motion, and it decides how cleanly and accurately the shaft lands on its final position — too little $K_d$ and the shaft overshoots and oscillates around the target (step 3); enough $K_d$ and it settles onto the target precisely, in one smooth motion (step 4).
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video13.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 11.3: MIT Mode Position Control : Position = 1.57, Velocity = 0, Feedforward Torque = 0, Kp = 5, Kd = 0</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/f78fa0c9-9ec8-4f87-8529-d2b2ed8a1cee
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video14.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 11.4: MIT Mode Position Control : Position = 1.57, Velocity = 0, Feedforward Torque = 0, Kp = 5, Kd = 1</i>
-      </p>
-</figure>
-</div>
+<p>
+<i>Video 11.3: MIT Mode Position Control : Position = 1.57, Velocity = 0, Feedforward Torque = 0, Kp = 5, Kd = 0</i>
+</p>
 
+https://github.com/user-attachments/assets/aa1433d6-e649-4922-bf47-1f8609046794
+
+<p>
+<i>Video 11.4: MIT Mode Position Control : Position = 1.57, Velocity = 0, Feedforward Torque = 0, Kp = 5, Kd = 1</i>
+</p>
 
 ## When to Use MIT Mode — and When Not
 

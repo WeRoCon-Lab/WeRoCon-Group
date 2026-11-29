@@ -273,11 +273,8 @@ python dual_motor_velocity_demo.py
 **What you should observe.** After the half-second wake-up pause, both shafts begin turning at essentially the same moment. The knee actuator settles into a calm, steady spin at 1.0 rad/s; the ankle actuator, spinning the whole time alongside it, settles at roughly double that rate — 2.0 rad/s — because that is the number its own dictionary entry asked for. The printed telemetry shows both `id=100` and `id=1` lines every tick, each motor's `v_cmd` matching its own `vel` closely (Chapter 8's PI velocity loop, running independently inside *each* driver — Chapter 12 §1's reminder that every mode ends at the same FOC engine applies twice here, once per motor). At `t = 15 s`, both motors are commanded to zero velocity together, pause briefly, and go limp together — turn either shaft by hand afterward to confirm.
 
 See the above code in action (Video Below):
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video26.mp4" width="640" height="360" controls></video>
-</figure>
-</div>
+
+https://github.com/user-attachments/assets/9481c0d8-4d61-43d6-9bf2-898bcf693534
 
 <br>
 
@@ -1449,11 +1446,9 @@ At the end of the run, both motors decelerate their commanded torque to zero, go
 
 See the above code in action (Video Below):
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video27.mp4" width="640" height="360" controls></video>
-      <p>Video 15.2: Knee and Ankle joint motors executing the time-based reference gait trajectory for 3 continuous gait cycles.</p></figure>
-</div>
+https://github.com/user-attachments/assets/a6c91c29-3031-4d7a-a15a-f154aff92e72
+
+<p>Video 15.2: Knee and Ankle joint motors executing the time-based reference gait trajectory for 3 continuous gait cycles.</p>
 
 <br>
 

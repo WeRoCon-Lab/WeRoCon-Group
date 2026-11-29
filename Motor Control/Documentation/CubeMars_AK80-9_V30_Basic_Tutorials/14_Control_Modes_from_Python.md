@@ -165,14 +165,11 @@ print("Done.")
 
 **What you should observe.** The shaft spins up to a modest steady speed, reverses at the two-second mark, and coasts to limp at the end. Watch the `vel` column: unlike every closed-loop recipe below, *nothing* is holding that number anywhere — brush the flag lightly with a fingertip (gently!) and the speed sags, because no controller is fighting for it. That sag **is** the lesson of Chapter 5.
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video16.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 14.1: Motor shaft action at Duty-Cycle = 0.04 for 4 seconds.</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/b6f4c780-e263-4cb6-9c17-25e78bbb92a6
+
+<p>
+<i>Video 14.1: Motor shaft action at Duty-Cycle = 0.04 for 4 seconds.</i>
+</p>
 
 ### 3.2 Current Loop Mode — Commanding the Push (Ch 6)
 
@@ -223,14 +220,11 @@ print("Done.")
 
 **What you should observe.** The `vel` column climbs the whole run — there is no target speed, only a target *push*. At 0 A the shaft coasts freely down on friction alone. If you experiment further, Chapter 6 §5's rule stands: unloaded-bench currents to about ±1 A, short bursts only.
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video17.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 14.2: Motor shaft action at Current = 0.6 A Control Loop for 6 seconds.</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/c947873c-3086-49be-9368-aedbe15d2dd6
+
+<p>
+<i>Video 14.2: Motor shaft action at Current = 0.6 A Control Loop for 6 seconds.</i>
+</p>
 
 ### 3.3 Current Brake Mode — the Electrical Handhold (Ch 7)
 
@@ -283,14 +277,11 @@ print("Done.")
 
 **What you should observe.** During the hold, the shaft resists your hand with a springless, syrupy firmness and mostly stays put; the moment the script ends, the same shaft turns freely. Two safety notes ride along. Test the hold with **fingertips on the flag only**, motor firmly mounted, nothing else near the shaft. And keep an eye on the `temp` column — Chapter 7 §5's lesson is that braking current is pure heat at standstill, which is exactly why this demo lasts six seconds and not six minutes.
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video18.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 14.3: Motor shaft action in Braking Current = 20 A Control Loop for 6 seconds.</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/333de1b5-61af-4127-b9eb-fbfc41cf7565
+
+<p>
+<i>Video 14.3: Motor shaft action in Braking Current = 20 A Control Loop for 6 seconds.</i>
+</p>
 
 ### 3.4 Velocity Loop Mode — the Plain Version (Ch 8)
 
@@ -343,14 +334,11 @@ finally:
 print("Done.")
 ```
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video19.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 14.4: Motor shaft action at Velocity = 2 rad/s Control Loop for 10 seconds (5s forward+ 5 seconds reverse).</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/a53a7a3c-7138-41df-8a28-d844da2f2bd5
+
+<p>
+<i>Video 14.4: Motor shaft action at Velocity = 2 rad/s Control Loop for 10 seconds (5s forward+ 5 seconds reverse).</i>
+</p>
 
 ### 3.5 Position Loop Mode — Handle with Caution (Ch 9)
 
@@ -407,14 +395,11 @@ print("Done.")
 
 **What you should observe.** A snap. The 30° trip happens so fast it reads as a single tick of the flag, then the shaft *holds* there — push it gently and it pushes back hard, because a position loop with an error is a motor with a mission. At `t = 3 s` it snaps home. Also notice what repeating the same command does: nothing — the loop streams `goal` fifty times a second, and forty-nine of those frames ask for a place the shaft already occupies. Absolute targets name *places*, not *distances* (Ch 9 §1).
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video20.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 14.5: Motor shaft action at Position = 30 rad Control Loop for 3 seconds.</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/7e283627-b5a6-4a3f-a65b-0e994383c2b7
+
+<p>
+<i>Video 14.5: Motor shaft action at Position = 30 rad Control Loop for 3 seconds.</i>
+</p>
 
 ### 3.6 Position–Velocity Mode — the Civilised Journey (Ch 10)
 
@@ -482,14 +467,11 @@ print("Done.")
 
 **What you should observe.** Run this back-to-back with §3.5 — that is the entire point of the pairing. Same kind of destination, opposite personality: the flag *ramps up*, cruises one calm turn to 270 degree from current position at about 21 rpm, ramps down, dwells, and glides home. The `vel` column tells the trapezoid story in numbers — up, flat, down — where §3.5's version was a single spike. This before/after is Chapter 10's argument made physical.
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video21.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 14.6: Motor shaft action at Position = 270 rad, Speed = 4000 ERPM, & Accelaration = 8000 ERPM Position-Velocity Control Loop for 6 seconds (3 secinds to go and 3 seconds to come back).</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/fc6c97b2-48a1-4ef5-adad-4ff71b5b8ffe
+
+<p>
+<i>Video 14.6: Motor shaft action at Position = 270 rad, Speed = 4000 ERPM, & Accelaration = 8000 ERPM Position-Velocity Control Loop for 6 seconds (3 secinds to go and 3 seconds to come back).</i>
+</p>
 
 > **Note:** In CubeMarsTool, Multi and Single are a selector in the Trap Control panel, and the serial protocol really does have two separate commands (COMM_SET_POS_MULTI / COMM_SET_POS_SINGLE — Ch 10 §7). But the CAN protocol's enum contains exactly seven packets (manual p. 32; Ch 6 §8's table) — and only one of them is a position–velocity frame: Control Mode ID 6, whose position field is the multi-turn ±36,000° coordinate. There is no single-turn CAN frame.
 
@@ -701,42 +683,29 @@ finally:
     print("Done. Motor limp; verify by hand before approaching.")
 ```
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video22.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 14.7: Impedance (Position) Control Mode at Desired POS = 1.57 rad, Kp = 2.0, Kd = 0.0, Des VEL = 0.0, Des TOR = 0.0. Notice the weird behaviour of the motor - The code is working fine and so is the motor; its just the question of how well you understand the importance of terms Kp and Kd here and how well you tune them. What happened here, with the damping constant Kd = 0, the rotor reacted so fast that the pi was unable to track its postion on time. By the time pi came to know that the rotor has arrived at its destination, it was already way past its intended goal. The feedback rate (200 Hz) is rthe culprit here. See the next video to know the PRO way of executing this motion.</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/da317e6a-6cba-4e82-b47f-cf1ca8801bef
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video23.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 14.8: Impedance (Position) Control Mode at Desired POS = 1.57 rad, Kp = 2.0, Kd = 0.2, Des VEL = 0.0, Des TOR = 0.0.</i>
-      </p>
-</figure>
-</div>
+<p>
+<i>Video 14.7: Impedance (Position) Control Mode at Desired POS = 1.57 rad, Kp = 2.0, Kd = 0.0, Des VEL = 0.0, Des TOR = 0.0. Notice the weird behaviour of the motor - The code is working fine and so is the motor; its just the question of how well you understand the importance of terms Kp and Kd here and how well you tune them. What happened here, with the damping constant Kd = 0, the rotor reacted so fast that the pi was unable to track its postion on time. By the time pi came to know that the rotor has arrived at its destination, it was already way past its intended goal. The feedback rate (200 Hz) is rthe culprit here. See the next video to know the PRO way of executing this motion.</i>
+</p>
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video24.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 14.9: Impedance (Velocity) Control Mode at Desired POS = 0.0 rad, Kp = 0.0, Kd = 0.8, Des VEL = 5.0, Des TOR = 0.0. The rotor is moving at a constant velocity close to about 2 rad/s.</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/e9eab47e-255e-46ba-ac66-b5df6e737021
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video25.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 14.10: Impedance (Torque) Control Mode at Desired POS = 0.0 rad, Kp = 0.0, Kd = 0.0, Des VEL = 0.0, Des TOR = 2.0. The rotor will rotate at full speed here.</i>
-      </p>
-</figure>
-</div>
+<p>
+<i>Video 14.8: Impedance (Position) Control Mode at Desired POS = 1.57 rad, Kp = 2.0, Kd = 0.2, Des VEL = 0.0, Des TOR = 0.0.</i>
+</p>
 
+https://github.com/user-attachments/assets/1f2b92b6-b543-4c48-a26c-c22cd2f52024
+
+<p>
+<i>Video 14.9: Impedance (Velocity) Control Mode at Desired POS = 0.0 rad, Kp = 0.0, Kd = 0.8, Des VEL = 5.0, Des TOR = 0.0. The rotor is moving at a constant velocity close to about 2 rad/s.</i>
+</p>
+
+https://github.com/user-attachments/assets/0e711a85-53cb-4b77-b2e1-0c493c72b16f
+
+<p>
+<i>Video 14.10: Impedance (Torque) Control Mode at Desired POS = 0.0 rad, Kp = 0.0, Kd = 0.0, Des VEL = 0.0, Des TOR = 2.0. The rotor will rotate at full speed here.</i>
+</p>
 
 ## 5. Troubleshooting, Mode by Mode
 

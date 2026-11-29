@@ -661,14 +661,11 @@ python first_motion.py
 
 **What you should observe.** Half a second of stillness while the motor wakes, then the shaft begins to rock: speeding up to about 1 rad/s (≈ 9.5 rpm — a tape flag on the shaft makes it vivid), slowing, reversing, one full back-and-forth every 5 seconds, three complete swings in the 15-second run. The terminal prints about ten lines per second, and the story to watch is `v_cmd` versus `vel`: the commanded and measured speeds should track each other within a few hundredths of a rad/s — that is Chapter 8's velocity loop doing its job inside the driver, fed by your Python. `pos` oscillates around wherever the shaft started, and `|i|` stays in the tenths of an amp for an unloaded shaft. At the end the motor decelerates to a stop under control, then goes limp — turn the shaft by hand to feel the difference — and the script prints `Done.` (If instead the motion dies after about half a second with the green LED going off and the printed numbers freezing into identical repeating lines, the power-on frame didn't reach the motor — §6's table has that exact row.)
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video15.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 13.1: Motor shaft action upon running the above code.</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/d356c331-ab37-4bdb-884d-bda1628ab1fa
+
+<p>
+<i>Video 13.1: Motor shaft action upon running the above code.</i>
+</p>
 
 ### 5.1 The Knobs, and How to Turn Them Safely
 

@@ -284,14 +284,11 @@ One thing you cannot see directly: the controller's direction decision happens i
 </figure>
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video6.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 7.1: Motor spinning at constant speed 38073 ERPM</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/5016e924-7b73-4d0f-ad63-0a394bab4c69
+
+<p>
+<i>Video 7.1: Motor spinning at constant speed 38073 ERPM</i>
+</p>
 
 <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
   <figure style="text-align: center; margin: 0;">
@@ -305,14 +302,11 @@ One thing you cannot see directly: the controller's direction decision happens i
 </figure>
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video7.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 7.2: Suddenly applying braking torque of 2A while the motor is spinning at constant velocity of 38073 ERPM</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/463ea0cd-c95a-4796-b938-12e04befe8a4
+
+<p>
+<i>Video 7.2: Suddenly applying braking torque of 2A while the motor is spinning at constant velocity of 38073 ERPM</i>
+</p>
 
 ## When to Use Current Brake Mode — and When Not
 

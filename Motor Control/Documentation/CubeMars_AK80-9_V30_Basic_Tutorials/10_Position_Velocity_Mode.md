@@ -166,14 +166,11 @@ The star of the chapter: first the very same 90° target as Ch 9's demo — this
 </figure>
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video9.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 10.1: Servo Trap Multi-Mode Control : Position = 90, Speed = 5000, Acceleration = 30000</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/4cc09cc1-e46e-4cc0-a211-3bd89cf1499e
+
+<p>
+<i>Video 10.1: Servo Trap Multi-Mode Control : Position = 90, Speed = 5000, Acceleration = 30000</i>
+</p>
 
 ### Demo 2 — Single-Turn Positioning
 
@@ -196,15 +193,11 @@ The compass dial of §3, visited quadrant by quadrant.
 </figure>
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;">
-  <figure style="text-align: center; margin: 0;">
-      <video src="videos/video10.mp4" width="640" height="360" controls></video>
-      <p style="width: 640px; text-align: center; margin-top: 4px;">
-      <i>Video 10.2: Servo Trap Single-Mode Control : Position = 90, Speed = 5000, Acceleration = 30000</i>
-      </p>
-</figure>
-</div>
+https://github.com/user-attachments/assets/31176f03-9156-434e-a22c-838e14e585f3
 
+<p>
+<i>Video 10.2: Servo Trap Single-Mode Control : Position = 90, Speed = 5000, Acceleration = 30000</i>
+</p>
 
 ## When to Use Position–Velocity Mode — and When Not
 
