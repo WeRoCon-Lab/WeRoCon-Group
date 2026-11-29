@@ -15,5 +15,7 @@ joints of the prosthetic leg along human gait trajectories from the Winter gait 
 | 6 | [Knee trajectory tracking](Documentation/Knee_Trajectory_Tracking.md) | Single-joint knee gait tracking |
 | 7 | [Ankle trajectory tracking](Documentation/ankle.md) | Single-joint ankle gait tracking |
 | 8 | [Simultaneous knee + ankle](Documentation/Knee_Ankle_Simultaenous_trajectory.md) | Two actuators on one CAN bus |
+| 9 | [AK80-9 V3.0 tutorial series](Documentation/CubeMars_AK80-9_V30_Basic_Tutorials/00_Contents.md) | 15 chapters: motor fundamentals, every control mode, Raspberry Pi 5 with Python, and a dual-motor knee and ankle capstone |
+| 10 | [Tutorial series code](Codes/ak80-9_tutorials) | Python scripts for the tutorial series, with the sample gait data used in Chapter 15 |
 
-The scripts are embedded in each guide.
+Guides 1–8 embed their scripts. The scripts for the tutorial series are in [`Codes/ak80-9_tutorials/`](Codes/ak80-9_tutorials).
