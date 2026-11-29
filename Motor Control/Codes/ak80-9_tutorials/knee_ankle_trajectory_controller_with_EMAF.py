@@ -502,11 +502,12 @@ def _find_heel_strikes_from_grf(grf_csv_path, angle_t):
     of it and validates STRIDE_COUNT against how many the trial actually
     contains.
 
-    Why the LEFT foot: this dataset's RIGHT-side force channels
-    (RForceY_Vertical in the *_grf.csv, and RVerticalF in *_insole_sim.csv)
-    are 100% NaN in every trial shipped with this release -- verified
-    directly against the download, not assumed. The LEFT foot's
-    LForceY_Vertical is real, complete data. That is why this whole
+    Why the LEFT foot: in this trial (normal_walk_1_1-2) the RIGHT-side
+    force channels (RForceY_Vertical in the *_grf.csv, and RVerticalF in
+    *_insole_sim.csv) are 100% NaN -- verified directly against the
+    download, not assumed. The LEFT foot's LForceY_Vertical is real,
+    complete data. Other trials differ, so check the *_grf.csv before
+    switching to another one. That is why this whole
     controller tracks the LEFT knee/ankle angle columns instead of the
     right ones (see knee_angle_l / ankle_angle_l in load_gait_cycle()
     below) -- the angle data and the force data used to segment it into

@@ -299,7 +299,7 @@ This chapter's controller uses the dataset's **"Walk" cyclic task, at the 1.2 m/
 
 #### One left leg — and why
 
-Every figure and constant in this chapter comes from the trial's **left** leg, not the right, even though the dataset's own Table 3 column order put the right leg first. This was not a style choice — it was forced by the data itself: every trial's `*_grf.csv` file has its **right-foot force channels (`RForceY_Vertical`, `RForceX`, `RForceZ`) entirely empty (100% NaN)**, verified directly against the real download. Cycle-boundary detection (below) needs real force data to find heel-strikes, and only the left foot has any, so the left knee/ankle angle columns are what this controller tracks.
+Every figure and constant in this chapter comes from the trial's **left** leg, not the right, even though the dataset's own Table 3 column order put the right leg first. This was not a style choice — it was forced by the data itself: in this trial, `normal_walk_1_1-2`, the `*_grf.csv` file has its **right-foot force channels (`RForceY_Vertical`, `RForceX`, `RForceZ`) entirely empty (100% NaN)**, verified directly against the real download. Cycle-boundary detection (below) needs real force data to find heel-strikes, and in this trial only the left foot has any, so the left knee/ankle angle columns are what this controller tracks. Which foot has force data differs between trials (some have it only for the right foot, others have partial data for both), so check the `*_grf.csv` file before pointing the script at a different trial.
 
 #### Sign-convention translation
 
@@ -340,7 +340,7 @@ The dataset organizes each subject's recordings by task and condition. For the W
 
   This controller reads `knee_angle_l` and `ankle_angle_l` by column **name**, not position — column-name access survives a reordered or re-exported CSV; a hard-coded column index does not.
 
-- **`*_grf.csv`** — used only to find where one gait cycle starts and ends (below). Also named-header, same `time` column. `RForceY_Vertical` (right foot, vertical) is entirely NaN in this release; `LForceY_Vertical` (left foot, vertical) is real force data in newtons, real body weight scale (peaks around 1000 N for an average adult), and is what this controller reads.
+- **`*_grf.csv`** — used only to find where one gait cycle starts and ends (below). Also named-header, same `time` column. `RForceY_Vertical` (right foot, vertical) is entirely NaN in this trial; `LForceY_Vertical` (left foot, vertical) is real force data in newtons, real body weight scale (peaks around 1000 N for an average adult), and is what this controller reads.
 
 **Finding the trial's stride boundaries.** This dataset does not ship a separate segmentation file, and does not stamp a `STATE` column with toe-off/heel-strike markers directly in the angle file the way Winter's Table A.4 does. `load_gait_cycle()` instead detects heel-strikes directly from the left foot's vertical ground-reaction force crossing a 20 N threshold — the same method Camargo et al. describe for this family of datasets (Sources, below) — which is self-contained and needs nothing beyond the two CSVs already being read. Verified against the real download: this method finds 18 heel-strikes in the `normal_walk_1_1-2` trial, i.e. **17 available strides**, at a stride period of 1.087 s ± 0.011 s (110 steps/min cadence). `STRIDE_COUNT` (in the script's USER SETTINGS, valid range 1–17 for this trial) picks how many of those strides to send to the motors, always starting from the trial's very first heel-strike and running straight through as recorded — real consecutive strides are already continuous motion, so there is no stride-selection or loop-closing decision to make here.
 
@@ -759,11 +759,12 @@ def _find_heel_strikes_from_grf(grf_csv_path, angle_t):
     of it and validates STRIDE_COUNT against how many the trial actually
     contains.
 
-    Why the LEFT foot: this dataset's RIGHT-side force channels
-    (RForceY_Vertical in the *_grf.csv, and RVerticalF in *_insole_sim.csv)
-    are 100% NaN in every trial shipped with this release -- verified
-    directly against the download, not assumed. The LEFT foot's
-    LForceY_Vertical is real, complete data. That is why this whole
+    Why the LEFT foot: in this trial (normal_walk_1_1-2) the RIGHT-side
+    force channels (RForceY_Vertical in the *_grf.csv, and RVerticalF in
+    *_insole_sim.csv) are 100% NaN -- verified directly against the
+    download, not assumed. The LEFT foot's LForceY_Vertical is real,
+    complete data. Other trials differ, so check the *_grf.csv before
+    switching to another one. That is why this whole
     controller tracks the LEFT knee/ankle angle columns instead of the
     right ones (see knee_angle_l / ankle_angle_l in load_gait_cycle()
     below) -- the angle data and the force data used to segment it into
@@ -2304,11 +2305,12 @@ def _find_heel_strikes_from_grf(grf_csv_path, angle_t):
     of it and validates STRIDE_COUNT against how many the trial actually
     contains.
 
-    Why the LEFT foot: this dataset's RIGHT-side force channels
-    (RForceY_Vertical in the *_grf.csv, and RVerticalF in *_insole_sim.csv)
-    are 100% NaN in every trial shipped with this release -- verified
-    directly against the download, not assumed. The LEFT foot's
-    LForceY_Vertical is real, complete data. That is why this whole
+    Why the LEFT foot: in this trial (normal_walk_1_1-2) the RIGHT-side
+    force channels (RForceY_Vertical in the *_grf.csv, and RVerticalF in
+    *_insole_sim.csv) are 100% NaN -- verified directly against the
+    download, not assumed. The LEFT foot's LForceY_Vertical is real,
+    complete data. Other trials differ, so check the *_grf.csv before
+    switching to another one. That is why this whole
     controller tracks the LEFT knee/ankle angle columns instead of the
     right ones (see knee_angle_l / ankle_angle_l in load_gait_cycle()
     below) -- the angle data and the force data used to segment it into
@@ -3646,11 +3648,12 @@ def _find_heel_strikes_from_grf(grf_csv_path, angle_t):
     of it and validates STRIDE_COUNT against how many the trial actually
     contains.
 
-    Why the LEFT foot: this dataset's RIGHT-side force channels
-    (RForceY_Vertical in the *_grf.csv, and RVerticalF in *_insole_sim.csv)
-    are 100% NaN in every trial shipped with this release -- verified
-    directly against the download, not assumed. The LEFT foot's
-    LForceY_Vertical is real, complete data. That is why this whole
+    Why the LEFT foot: in this trial (normal_walk_1_1-2) the RIGHT-side
+    force channels (RForceY_Vertical in the *_grf.csv, and RVerticalF in
+    *_insole_sim.csv) are 100% NaN -- verified directly against the
+    download, not assumed. The LEFT foot's LForceY_Vertical is real,
+    complete data. Other trials differ, so check the *_grf.csv before
+    switching to another one. That is why this whole
     controller tracks the LEFT knee/ankle angle columns instead of the
     right ones (see knee_angle_l / ankle_angle_l in load_gait_cycle()
     below) -- the angle data and the force data used to segment it into
@@ -4366,7 +4369,6 @@ Nothing else in the impedance law, gain values, or loop structure changes betwee
 4. **This tutorial series, Chapters 13–15** — the Raspberry Pi / CAN / EPICally Powerful stack (Ch 13), the full EP phrasebook and the impedance-control pattern this controller reuses verbatim (Ch 14 §4.2), the dual-motor `ActuatorGroup` / `lifecycle()` skeleton this step builds on directly (Ch 15 Step 2), and Position–Velocity Mode's `make_position_velocity_mode_message` builder used for homing (Ch 10, Ch 14 §3.6); Ch 2 §6 (the 0.5701 N·m/A torque constant used here); Ch 6 (Current Loop Mode, the wire-level mode this controller actually commands).
 5. **SciPy documentation**, `scipy.interpolate.CubicSpline` — the spline-and-analytic-derivative technique used in §3.3 to generate a smooth, self-consistent $P_d(t)$/$V_d(t)$ pair from the dataset's discrete samples.
 6. **The Open-Source Leg (OSL) project, opensourceleg.readthedocs.io** — the reference knee/ankle position and impedance control examples this chapter's joint-limit constants and gear-ratio callout (§3.4) are checked against.
-4. **SciPy documentation**, `scipy.interpolate.CubicSpline` and `scipy.io.loadmat` — the spline-and-analytic-derivative technique used in §3.3 to generate a smooth, self-consistent $P_d(t)$/$V_d(t)$ pair, and the segmentation-file reader used in §3.2's cycle-boundary detection.
 
 ### Dataset Citation
 
