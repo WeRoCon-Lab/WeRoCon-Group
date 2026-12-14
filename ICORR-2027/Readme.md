@@ -23,8 +23,11 @@ cp -r datasets Sim2Real_Hardware_Test_Codes/
 cp -r datasets Standalone_Hardware_Test_Codes/test_codes/
 ```
 
-On Windows PowerShell use `Copy-Item -Recurse -Force datasets <folder>\`. Git ignores these
-copies. Keep `common/` next to the `Simulation_Codes/` and `Sim2Real_Hardware_Test_Codes/`
+On Windows PowerShell use `Copy-Item -Recurse -Force datasets <folder>\`. Copy only into the
+folders you will run. Git ignores these copies; repeat the copy if `datasets/` changes. Check
+that e.g. `Simulation_Codes/datasets/normal_walk_1-2/` exists afterwards; a `FileNotFoundError`
+on a CSV means the copy is missing. Which trial each script uses is listed in
+[`datasets/README.md`](datasets/README.md). Keep `common/` next to the `Simulation_Codes/` and `Sim2Real_Hardware_Test_Codes/`
 folders: both import the network link from it. The standalone tests do not use `common/`.
 
 > **These scripts command real actuators.** Read the safety section of the relevant README

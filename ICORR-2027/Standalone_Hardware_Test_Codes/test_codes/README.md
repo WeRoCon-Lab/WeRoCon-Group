@@ -43,7 +43,9 @@ cp -r datasets Standalone_Hardware_Test_Codes/test_codes/                      #
 Copy-Item -Recurse -Force datasets Standalone_Hardware_Test_Codes\test_codes\   # Windows PowerShell
 ```
 
-Git ignores this copy. Then, from your computer (replace `pi@raspberrypi.local` and the
+You should now have `test_codes/datasets/normal_walk_1-2/…` (the trial list is in
+[`datasets/README.md`](../../datasets/README.md)). Git ignores this copy; the `datasets/` folder
+must travel with `test_codes/` to the Pi. Then, from your computer (replace `pi@raspberrypi.local` and the
 destination as needed):
 
 ```bash

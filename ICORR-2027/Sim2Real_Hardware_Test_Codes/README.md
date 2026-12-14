@@ -60,10 +60,15 @@ created the first time that script is run, with a fresh `run_<N>` every time.
 `datasets/<trial>/...` **next to itself**. From the `ICORR-2027` folder, run once:
 
 ```bash
-cp -r datasets Sim2Real_Hardware_Test_Codes/
+cp -r datasets Sim2Real_Hardware_Test_Codes/                      # Linux / Raspberry Pi
 ```
 
-Git ignores this copy; repeat the command if the master datasets change. If you are short of
+```powershell
+Copy-Item -Recurse -Force datasets Sim2Real_Hardware_Test_Codes\   # Windows PowerShell
+```
+
+You should now have `Sim2Real_Hardware_Test_Codes/datasets/normal_walk_1-2/…`. Which trial
+each script uses is listed in [`../datasets/README.md`](../datasets/README.md). Git ignores this copy; repeat the command if the master datasets change. If you are short of
 space you can delete trials you don't need from the copy.
 
 Paths are resolved from the script's own location (`os.path.abspath(__file__)`), not the
