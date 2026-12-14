@@ -1,0 +1,5 @@
+# Local copies of ICORR-2027/datasets/ made during workspace setup.
+# Only the master copy in ICORR-2027/datasets/ belongs in git.
+Simulation_Codes/datasets/
+Sim2Real_Hardware_Test_Codes/datasets/
+Standalone_Hardware_Test_Codes/test_codes/datasets/
