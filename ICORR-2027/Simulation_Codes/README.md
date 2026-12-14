@@ -90,6 +90,21 @@ ICORR-2027/                            ← keep this folder structure on every c
 Every path inside the code is **relative** to the file that uses it. Keep the `ICORR-2027`
 structure: sim-to-real mode imports `../common/sim_link.py`.
 
+### Get the CAD meshes (Git LFS)
+
+The 80 `.stl` files in `osl_v2_0_assembly/meshes/` (about 63 MB) are stored with
+[Git LFS](https://git-lfs.com). Install it **before cloning**, once per machine:
+
+```bash
+git lfs install
+git clone <repo-url>
+```
+
+If you already cloned, run `git lfs pull` inside the repository. If the meshes are missing
+or the model fails to load with a mesh-parsing error, the files are still tiny text
+"pointer" files (about 130 bytes each). This also happens with GitHub's **Download ZIP**,
+which does not include LFS files: use `git clone` instead.
+
 ### Set up your workspace: copy the datasets
 
 The scripts read the gait data from a `datasets/` folder **inside the working folder**.

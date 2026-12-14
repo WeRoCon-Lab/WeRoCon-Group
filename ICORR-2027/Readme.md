@@ -12,6 +12,14 @@ leg together, and standalone hardware tests.
 | [`common/`](common) | `sim_link.py`, the network link used by both sides | Both |
 | [`datasets/`](datasets) | Master copy of the gait trials; copied into each working folder during setup | — |
 
+## Get the repository (Git LFS)
+
+The CAD meshes used by the simulation (`Simulation_Codes/osl_v2_0_assembly/meshes/*.stl`) are
+stored with [Git LFS](https://git-lfs.com). Run `git lfs install` once, **then** `git clone`.
+If you cloned earlier, run `git lfs pull`. Without LFS, or with GitHub's "Download ZIP", the
+meshes are tiny pointer files and the simulation will not load. Details in the
+[Simulation README](Simulation_Codes/README.md#get-the-cad-meshes-git-lfs).
+
 ## Set up your workspace
 
 The scripts read gait data from a `datasets/` folder inside their own folder. From this
